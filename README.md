@@ -1,16 +1,55 @@
-## Hi there 👋
+Hi, I'm Prarthana 
 
-<!--
-**prarthanas2613/prarthanas2613** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & ML Enthusiast | Python Full Stack Intern | Python | Deep Learning  
 
-Here are some ideas to get you started:
+ABOUT ME
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+I am an aspiring AI & ML Engineer with hands-on experience in machine learning, deep learning, and python full-stack development.  
+I enjoy building real-world projects using Python, Django, Flask, and modern AI frameworks.
+
+
+SKILLS & TOOLS
+
+Languages:
+
+Python, OOPs, C, Microsoft
+
+AI / ML:
+
+TensorFlow, Keras, PyTorch, OpenCV, DeepFace, NLP
+
+Web:
+
+Django, Flask, Streamlit
+
+Databases:
+
+MongoDB, MySQL, NoSQL, Oracle
+
+Cloud & Devops:
+
+AWS: EC2, S3, VPC, IAM, Lambda, CloudWatch, CloudFormation
+
+GCP: Compute Engine, Cloud Storage (basic)
+
+Tools:
+
+Git, GitHub, VS Code
+
+
+
+ PROJECTS
+- Fake Indian Currency Classification using PCA & ANN
+- Brain Cancer Detection & Classification using CNN
+- AI- Based Mental Health Monitoring System
+- Django-based Web Portal | Full-Stack Web Development
+- Diverse Dimension: Facial Recognition Technology & Human Identy
+
+
+
+CONNECT WITH ME
+-  LinkedIn: www.linkedin.com/in/prarthana-s-671226312
+-  Email: prarthanasridharan@gmail.com
+
+ Feel free to explore my repositories and connect with me
